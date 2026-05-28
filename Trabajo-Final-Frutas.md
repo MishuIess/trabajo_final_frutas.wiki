@@ -39,7 +39,7 @@ GitHub es una plataforma utilizada para almacenar y versionar proyectos de softw
 Se creó dos dataset:
 *  Dataset CSV
 
-El primer dataset corresponde al archivo frutas_5000_datos.csv, el cual contiene información relacionada con frutas. Entre las variables presentes se encuentran ID,Fruta,Cantidad,Precio,Fecha.
+El primer dataset corresponde al archivo frutas_5000_datos.csv, el cual contiene información relacionada con frutas. Entre las variables presentes se encuentran ID, Fruta, Cantidad, Precio y Fecha.
 
 * Dataset SQLite
 
