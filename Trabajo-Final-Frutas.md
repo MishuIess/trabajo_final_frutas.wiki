@@ -2,7 +2,7 @@
 
 ## 1.- Introducción
 
-En el presente trabajo final se utilizó la herramienta de ciencia de datos Python, enfocándose en realizar un análisis y visualización de datos. Para el desarrollo de las actividades se trabajó con dos fuentes de información: un dataset en formato CSV relacionado con la salud mental adolescente y una base de datos SQLite que contiene información de encuestas sobre salud mental.
+En el presente trabajo final se utilizó la herramienta de ciencia de datos Python, enfocándose en realizar un análisis y visualización de datos. Para el desarrollo de las actividades se trabajó con dos fuentes de información: un dataset en formato CSV relacionado con frutas y una base de datos SQLite que contiene información de las frutas preferidas o favoritas.
 
 A lo largo del desarrollo se ejecutaron procesos de carga, exploración, depuración, integración y análisis de datos utilizando la librería Pandas, permitiendo organizar y procesar la información de manera eficiente. Asimismo, se elaboraron diversas visualizaciones estadísticas mediante Matplotlib, con el propósito de representar gráficamente los datos y facilitar su interpretación.
 
@@ -36,14 +36,14 @@ SQLite es una biblioteca escrita en C que implementa un motor de base de datos S
 GitHub es una plataforma utilizada para almacenar y versionar proyectos de software. En este proyecto se utilizó para alojar el notebook, datasets, base de datos y documentación.
 
 ## 3.- Descripción del dataset usado
-Se utilizo dos dataset:
+Se creó dos dataset:
 *  Dataset CSV
 
-El primer dataset corresponde al archivo Teen_Mental_Health_Dataset.csv, el cual contiene información relacionada con la salud mental de adolescentes. Entre las variables presentes se encuentran edad, género, nivel de estrés y otros indicadores asociados al bienestar emocional.
+El primer dataset corresponde al archivo frutas_5000_datos.csv, el cual contiene información relacionada con frutas. Entre las variables presentes se encuentran ID,Fruta,Cantidad,Precio,Fecha.
 
 * Dataset SQLite
 
-El segundo dataset corresponde a la base de datos mental_health.sqlite, específicamente a la tabla Answer, la cual contiene información de respuestas de encuestas sobre salud mental. Las columnas utilizadas fueron:
+El segundo dataset corresponde a la base de datos personas_frutas.sqlite, específicamente posee: 
 
 ## 4.- Descripción de los pasos realizados en el proyecto 
 Para el desarrollo del trabajo final se realizaron las siguientes actividades:
