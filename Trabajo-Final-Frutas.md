@@ -62,9 +62,11 @@ Para el desarrollo del trabajo final se realizaron las siguientes actividades:
 
 * Gráfico de barras:
 El gráfico de barras permite visualizar la cantidad de personas que prefieren cada tipo de fruta. Esta visualización facilita comparar rápidamente cuál es la fruta más consumida dentro del dataset.
+<img width="500" height="500" alt="cant_frut" src="https://github.com/user-attachments/assets/d951c9ad-03f3-467f-bee5-3c021737b675" />
 
 * Gráfico circular:
 Representa el porcentaje de participación de cada fruta favorita respecto al total de personas registradas. Ayuda a identificar de manera visual la distribución del consumo de frutas.
+<img width="500" height="500" alt="porcent_frut" src="https://github.com/user-attachments/assets/99afde8a-4868-4963-9a98-dce3507f314e" />
 
 ## 5.- Conclusiones
 El uso de la herramienta de Python permitió procesar información proveniente de diferentes fuentes de datos, incluyendo archivos CSV y bases de datos SQLite.
