@@ -43,7 +43,7 @@ El primer dataset corresponde al archivo frutas_5000_datos.csv, el cual contiene
 
 * Dataset SQLite
 
-El segundo dataset corresponde a la base de datos personas_frutas.sqlite, específicamente posee: 
+El segundo dataset corresponde a la base de datos personas_frutas.sqlite, específicamente posee: SurveyID, Nombre, Edad, Ciudad, Fruta Favorita y Consumo Semanal. 
 
 ## 4.- Descripción de los pasos realizados en el proyecto 
 Para el desarrollo del trabajo final se realizaron las siguientes actividades:
@@ -51,21 +51,20 @@ Para el desarrollo del trabajo final se realizaron las siguientes actividades:
 * Importación de librerías necesarias como Pandas, Matplotlib y SQLite.
 * Se debe crear los archivos tanto .csv y .sqlite
 * Carga del dataset CSV utilizando la función read_csv().
-* Conexión a la base de datos SQLite mediante sqlite.connect().
-* Lectura de información desde la tabla Answer utilizando consultas SQL.
-* Exploración de los datos mediante funciones como head(), info() y describe().
-* Limpieza de datos eliminando registros nulos.
+* Conexión a la base de datos SQLite mediante sqlite3.connect().
+* Lectura de información utilizando consultas SQL.
 * Integración de ambos datasets utilizando la función merge() de Pandas.
 * Generación de visualizaciones estadísticas con Matplotlib.
 * Exportación del dataset final procesado.
 * Organización y subida de archivos al repositorio GitHub.
 
 ### 4.1.- Descripción de las visualizaciones generadas
+
 * Gráfico de barras:
-Las visualizaciones generadas permitieron representar gráficamente información relevante obtenida tanto del dataset CSV como de la base de datos SQLite. Se elaboró un gráfico de barras para representar la cantidad de respuestas registradas por encuesta dentro de la base de datos SQLite y otro gráfico de barras para mostrar la cantidad de estudiantes según su nivel de estrés, facilitando así la interpretación de los datos obtenidos.
+El gráfico de barras permite visualizar la cantidad de personas que prefieren cada tipo de fruta. Esta visualización facilita comparar rápidamente cuál es la fruta más consumida dentro del dataset.
 
 * Gráfico circular:
-Se elaboró dos gráficos circulares para mostrar el porcentaje de respuestas registradas por encuesta (SurveyID) dentro de la base de datos SQLite y el otro gráfico circular relacionado con la distribución de los niveles de estrés de los estudiantes, permitiendo observar de forma clara la proporción de cada categoría presente en el dataset analizado.
+Representa el porcentaje de participación de cada fruta favorita respecto al total de personas registradas. Ayuda a identificar de manera visual la distribución del consumo de frutas.
 
 ## 5.- Conclusiones
 El uso de la herramienta de Python permitió procesar información proveniente de diferentes fuentes de datos, incluyendo archivos CSV y bases de datos SQLite.
