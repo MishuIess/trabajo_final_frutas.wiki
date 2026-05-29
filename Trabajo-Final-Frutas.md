@@ -68,6 +68,12 @@ El gráfico de barras permite visualizar la cantidad de personas que prefieren c
 Representa el porcentaje de participación de cada fruta favorita respecto al total de personas registradas. Ayuda a identificar de manera visual la distribución del consumo de frutas.
 <img width="500" height="500" alt="porcent_frut" src="https://github.com/user-attachments/assets/99afde8a-4868-4963-9a98-dce3507f314e" />
 
+* Gráfico con Bokeh
+<img width="607" height="378" alt="bokehF" src="https://github.com/user-attachments/assets/994ac900-80fd-4f3c-9160-6692b55fb84d" />
+
+* Gráfico con Pygwalker
+<img width="1005" height="643" alt="pygwalkerF" src="https://github.com/user-attachments/assets/293bee72-334a-4fd2-a33a-18686abed93d" />
+
 ## 5.- Conclusiones
 El uso de la herramienta de Python permitió procesar información proveniente de diferentes fuentes de datos, incluyendo archivos CSV y bases de datos SQLite.
 
